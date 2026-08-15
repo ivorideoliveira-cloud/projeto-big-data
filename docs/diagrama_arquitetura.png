@@ -1,0 +1,15 @@
+[Dataset CSV (Kaggle)]
+         ↓
+[Script Python Ingestão]
+         ↓
+[Pasta /data/bronze (CSV Bruto)]
+         ↓
+[Script Python Limpeza (Pandas)]
+         ↓
+[Pasta /data/silver (Parquet Limpo)]
+         ↓
+[Script Python Agregação (Pandas)]
+         ↓
+[Pasta /data/gold (Parquet Agregado)]
+         ↓
+[DuckDB / Visualização Streamlit]
